@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #19172a;
+    display: flex;
+}
+.box h1{
+    color: yellow;
+    font-size: 50px;
+    padding-left: 80px;
+    padding-top: 30px;
+}
+.box2{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 300px;
+}
+#tugma1{
+    padding: 5px 50px;
+    background-color: white;
+    border-radius: 10px;
+    color: white;
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+}
+#tugma1::after{
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    border-radius: 8px;
+    background-color: #2193b0;
+    color: white;
+    transition: 1s;
+    position: absolute;
+    z-index: -1;
+}
+.box2 #tugma1:hover::after{
+    width: 100%;
+    color: black;
+}
+.box2 #tugma2{
+    padding: 5px 50px;
+    background-color: #ffffff;
+    color: white;
+    border-radius: 10px;
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+}
+#tugma2::after{
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    border-radius: 8px;
+    background-color: #2193b0;
+    color: white;
+    transition: 1s;
+    position: absolute;
+    z-index: -1;
+}
+.box2 #tugma2:hover::after{
+    width: 60%;
+}
+#tugma2::before{
+    content: "";
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 100%;
+    border-radius: 8px;
+    background-color: #2193b0;
+    color: white;
+    transition: 1s;
+    position: absolute;
+    z-index: -1;
+}
+.box2 #tugma2:hover::before{
+    width: 60%;
+}
